@@ -1,0 +1,1384 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <!-- ==================================================
+         01. CONFIGURAÇÕES FUNDAMENTAIS
+    =================================================== -->
+
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta name="theme-color" content="#28335D" />
+
+    <meta name="color-scheme" content="dark" />
+
+    <!-- ==================================================
+         02. SEO — SEARCH ENGINE OPTIMIZATION
+    =================================================== -->
+
+    <title>RetroGames Floripa | Videogames Retrô e Nostalgia</title>
+
+    <meta
+      name="description"
+      content="Explore o universo dos videogames dos anos 80, 90 e 2000 com Fernando Floripa. Histórias, curiosidades, colecionismo, raridades e nostalgia gamer."
+    />
+
+    <meta name="author" content="Fernando Floripa" />
+
+    <!-- Demonstração: impedir indexação antes da aprovação -->
+    <meta name="robots" content="noindex, follow" />
+
+    <!-- Adicionar canonical após definição do domínio oficial -->
+
+    <!-- ==================================================
+         03. OPEN GRAPH — REDES SOCIAIS
+    =================================================== -->
+
+    <meta property="og:type" content="website" />
+
+    <meta property="og:locale" content="pt_BR" />
+
+    <meta property="og:site_name" content="RetroGames Floripa" />
+
+    <meta property="og:title" content="RetroGames Floripa — Grandes Jogos. Grandes Memórias." />
+
+    <meta
+      property="og:description"
+      content="Uma viagem pelo universo dos videogames clássicos, colecionismo e nostalgia."
+    />
+
+    <!-- Adicionar og:url e og:image com URLs absolutas
+         após definição da hospedagem -->
+
+    <!-- ==================================================
+         04. TWITTER / X CARDS
+    =================================================== -->
+
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <meta name="twitter:title" content="RetroGames Floripa" />
+
+    <meta name="twitter:description" content="A nostalgia dos videogames continua viva." />
+
+    <!-- Adicionar twitter:image após publicação -->
+
+    <!-- ==================================================
+         05. FAVICON E WEB MANIFEST
+    =================================================== -->
+
+    <!-- Ativar após criação dos ícones:
+
+    <link
+      rel="icon"
+      type="image/png"
+      href="assets/icons/favicon-32x32.png"
+      sizes="32x32"
+    />
+
+    <link
+      rel="apple-touch-icon"
+      href="assets/icons/apple-touch-icon.png"
+    />
+
+    <link rel="manifest" href="site.webmanifest" />
+
+    -->
+
+    <!-- ==================================================
+         06. TIPOGRAFIA
+    =================================================== -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Press+Start+2P&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- ==================================================
+         07. ARQUIVOS CSS
+    =================================================== -->
+
+    <link rel="stylesheet" href="assets/css/variables.css" />
+    <link rel="stylesheet" href="assets/css/reset.css" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/animations.css" />
+    <link rel="stylesheet" href="assets/css/responsive.css" />
+
+    <!-- ==================================================
+         08. DADOS ESTRUTURADOS — SCHEMA.ORG
+    =================================================== -->
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Person",
+            "@id": "#fernando",
+            "name": "Fernando Floripa",
+            "alternateName": "RetroGames Floripa",
+            "jobTitle": "Criador de conteúdo e colecionador de videogames",
+            "description": "Criador de conteúdo sobre videogames retrô, histórias, curiosidades e colecionismo.",
+            "knowsAbout": [
+              "Videogames retrô",
+              "Colecionismo de videogames",
+              "História dos videogames",
+              "Jogos clássicos",
+              "Consoles antigos"
+            ],
+            "sameAs": ["https://www.instagram.com/retrogamesfloripa/"]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "#website",
+            "name": "RetroGames Floripa",
+            "inLanguage": "pt-BR",
+            "description": "Conteúdos sobre videogames clássicos, nostalgia e colecionismo.",
+            "about": {
+              "@id": "#fernando"
+            }
+          },
+          {
+            "@type": "WebPage",
+            "@id": "#homepage",
+            "name": "RetroGames Floripa",
+            "inLanguage": "pt-BR",
+            "isPartOf": {
+              "@id": "#website"
+            },
+            "mainEntity": {
+              "@id": "#fernando"
+            }
+          }
+        ]
+      }
+    </script>
+  </head>
+
+  <body>
+    <!-- ==================================================
+         09. ACESSIBILIDADE
+    =================================================== -->
+
+    <a href="#main-content" class="skip-link"> Pular para o conteúdo </a>
+
+    <!-- ==================================================
+         10. HEADER — NAVEGAÇÃO PRINCIPAL
+    =================================================== -->
+
+    <header class="header" id="header">
+      <div class="container header-container">
+        <a href="#inicio" class="header-logo" aria-label="RetroGames Floripa — Início">
+          <span class="logo-name">RetroGames</span>
+          <span class="logo-subtitle">FLORIPA</span>
+        </a>
+
+        <nav class="desktop-nav" aria-label="Navegação principal">
+          <ul class="nav-list">
+            <li><a href="#inicio">Início</a></li>
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#colecao">Coleção</a></li>
+            <li><a href="#conteudos">Conteúdos</a></li>
+            <li><a href="#parceiros">Parceiros</a></li>
+          </ul>
+        </nav>
+
+        <a href="#contato" class="btn btn-primary header-cta"> Seja parceiro </a>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-label="Abrir menu"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+          hidden
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+
+      <!-- MENU MOBILE -->
+
+      <nav class="mobile-menu" id="mobile-menu" aria-label="Navegação mobile" hidden>
+        <ul class="mobile-nav-list">
+          <li><a href="#inicio">Início</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#linha-do-tempo">Uma viagem no tempo</a></li>
+          <li><a href="#colecao">Coleção</a></li>
+          <li><a href="#conteudos">Conteúdos</a></li>
+          <li><a href="#parceiros">Parceiros</a></li>
+          <li><a href="#contato">Seja parceiro</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <!-- ==================================================
+           11. HERO — PRESS START
+      =================================================== -->
+
+      <section class="hero section" id="inicio" aria-labelledby="hero-title">
+        <div class="hero-background" aria-hidden="true"></div>
+
+        <div class="hero-overlay" aria-hidden="true"></div>
+
+        <div class="hero-decoration" aria-hidden="true"></div>
+
+        <div class="container hero-container">
+          <div class="hero-content">
+            <span class="eyebrow hero-eyebrow"> PLAYER 01 — A NOSTALGIA CONTINUA </span>
+
+            <h1 id="hero-title">
+              Grandes jogos.
+              <span>Grandes memórias.</span>
+            </h1>
+
+            <p class="hero-description">
+              Uma viagem pelo universo dos videogames dos anos 80, 90 e 2000. Histórias,
+              curiosidades, raridades e uma paixão que atravessa gerações.
+            </p>
+
+            <div class="hero-actions">
+              <a href="#linha-do-tempo" class="btn btn-primary">
+                <span aria-hidden="true">▶</span>
+                PRESS START
+              </a>
+
+              <a href="#colecao" class="btn btn-outline"> Explorar coleção </a>
+            </div>
+
+            <div class="hero-platforms">
+              <span>Conecte-se com a nostalgia</span>
+
+              <a
+                href="https://www.instagram.com/retrogamesfloripa/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Instagram
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <a href="#sobre" class="scroll-indicator" aria-label="Conhecer Fernando Floripa">
+          <span>SCROLL DOWN</span>
+          <span aria-hidden="true">↓</span>
+        </a>
+      </section>
+
+      <!-- ==========================================================
+     COMUNIDADE — REDES SOCIAIS
+========================================================== -->
+
+      <section class="social-strip" aria-label="Redes sociais da RetroGames Floripa">
+        <div class="container">
+          <div class="social-strip-grid">
+            <!-- Instagram -->
+            <a
+              class="social-strip-card"
+              href="https://www.instagram.com/retrogamesfloripa/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Instagram da RetroGames Floripa"
+            >
+              <div class="social-strip-icon">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  aria-hidden="true"
+                >
+                  <rect x="3" y="3" width="18" height="18" rx="5"></rect>
+                  <circle cx="12" cy="12" r="4"></circle>
+                  <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"></circle>
+                </svg>
+              </div>
+
+              <strong class="social-strip-number" data-counter="65000">65 mil+</strong>
+              <span class="social-strip-name">Instagram</span>
+              <span class="social-strip-label">Seguidores</span>
+            </a>
+
+            <!-- YouTube -->
+            <a
+              class="social-strip-card"
+              href="https://www.youtube.com/@RetroGamesFloripa"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="YouTube da RetroGames Floripa"
+            >
+              <div class="social-strip-icon">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  aria-hidden="true"
+                >
+                  <rect x="2" y="5" width="20" height="14" rx="4"></rect>
+                  <path d="M10 8.5L16 12L10 15.5Z" fill="currentColor" stroke="none"></path>
+                </svg>
+              </div>
+
+              <strong class="social-strip-number" data-counter="6000">6 mil+</strong>
+              <span class="social-strip-name">YouTube</span>
+              <span class="social-strip-label">Inscritos</span>
+            </a>
+
+            <!-- TikTok -->
+            <a
+              class="social-strip-card"
+              href="https://www.tiktok.com/@retrogamesfloripa"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="TikTok da RetroGames Floripa"
+            >
+              <div class="social-strip-icon">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2.1"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M14 3v13a4.5 4.5 0 1 1-4.5-4.5M14 3c.5 4 3 6 6 6"></path>
+                </svg>
+              </div>
+
+              <strong class="social-strip-number" data-counter="5000">5 mil+</strong>
+              <span class="social-strip-name">TikTok</span>
+              <span class="social-strip-label">Seguidores</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================================================
+           13. SOBRE — FERNANDO FLORIPA
+      =================================================== -->
+
+      <section class="section about-section" id="sobre" aria-labelledby="about-title">
+        <div class="container about-grid">
+          <div class="about-visual">
+            <div class="about-image-frame">
+              <!-- Inserir fotografia oficial após aprovação -->
+              <img
+                src="assets/images/sobre/fernando-floripa.png"
+                alt="Ilustração em Pixel Art de Fernando Floripa segurando um controle clássico de videogame"
+                class="about-image"
+                width="1122"
+                height="1402"
+                loading="lazy"
+                decoding="async"
+              />
+
+              <span class="image-corner corner-top"></span>
+              <span class="image-corner corner-bottom"></span>
+            </div>
+
+            <div class="about-image-caption">
+              <span>PLAYER 01</span>
+              <strong>Fernando Floripa</strong>
+            </div>
+          </div>
+
+          <div class="about-content">
+            <span class="eyebrow">QUEM ESTÁ POR TRÁS</span>
+
+            <h2 id="about-title">
+              Muito além de
+              <span>apertar o Start.</span>
+            </h2>
+
+            <p>
+              Sou Fernando Floripa, colecionador apaixonado por retrogames e criador de conteúdo
+              sobre o universo dos videogames clássicos.
+            </p>
+
+            <p>
+              A RetroGames Floripa é um espaço dedicado às histórias, curiosidades, raridades e
+              memórias que fazem parte da cultura gamer.
+            </p>
+
+            <p>
+              Dos consoles que marcaram os anos 80 aos jogos inesquecíveis dos anos 2000, a proposta
+              é manter viva a nostalgia que conecta diferentes gerações.
+            </p>
+
+            <a
+              href="https://www.instagram.com/retrogamesfloripa/"
+              class="btn btn-primary"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Conheça meu Instagram
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================================================
+           14. LINHA DO TEMPO — GERAÇÕES
+      =================================================== -->
+
+      <section
+        class="section timeline-section"
+        id="linha-do-tempo"
+        aria-labelledby="timeline-title"
+      >
+        <div class="container">
+          <div class="section-heading">
+            <span class="eyebrow">SELECIONE SUA GERAÇÃO</span>
+
+            <h2 id="timeline-title">Uma viagem <span>no tempo.</span></h2>
+
+            <p>Três décadas que transformaram para sempre a história dos videogames.</p>
+          </div>
+
+          <div class="timeline-grid">
+            <!-- ANOS 80 -->
+
+            <article class="generation-card generation-80">
+              <div class="generation-visual">
+                <img
+                  src="assets/images/colecao/anos-80/geracao-80.png"
+                  alt="Ilustração em Pixel Art representando os videogames clássicos dos anos 80"
+                  width="1200"
+                  height="900"
+                  loading="lazy"
+                  decoding="async"
+                />
+
+                <span class="generation-level">LEVEL 01</span>
+              </div>
+
+              <div class="generation-content">
+                <span class="generation-year">1980 — 1989</span>
+
+                <h3>Anos 80</h3>
+
+                <p>A popularização dos consoles domésticos, dos arcades e dos jogos em 8 bits.</p>
+
+                <ul class="generation-consoles">
+                  <li>Atari 2600</li>
+                  <li>Nintendo Entertainment System</li>
+                  <li>Master System</li>
+                </ul>
+              </div>
+            </article>
+
+            <!-- ANOS 90 -->
+
+            <article class="generation-card generation-90">
+              <div class="generation-visual">
+                <img
+                  src="assets/images/colecao/anos-90/geracao-90.png"
+                  alt="Ilustração em Pixel Art representando a geração dos videogames de 16 bits e 3D dos anos 90"
+                  width="1200"
+                  height="900"
+                  loading="lazy"
+                  decoding="async"
+                />
+
+                <span class="generation-level">LEVEL 02</span>
+              </div>
+
+              <div class="generation-content">
+                <span class="generation-year">1990 — 1999</span>
+
+                <h3>Anos 90</h3>
+
+                <p>
+                  A era dos 16 bits, a evolução dos jogos portáteis e a chegada dos mundos em 3D.
+                </p>
+
+                <ul class="generation-consoles">
+                  <li>Super Nintendo</li>
+                  <li>Mega Drive</li>
+                  <li>PlayStation</li>
+                  <li>Nintendo 64</li>
+                </ul>
+              </div>
+            </article>
+
+            <!-- ANOS 2000 -->
+
+            <article class="generation-card generation-2000">
+              <div class="generation-visual">
+                <img
+                  src="assets/images/colecao/anos-2000/geracao-2000.png"
+                  alt="Ilustração em Pixel Art representando a evolução dos consoles e videogames dos anos 2000"
+                  width="1200"
+                  height="900"
+                  loading="lazy"
+                  decoding="async"
+                />
+
+                <span class="generation-level">LEVEL 03</span>
+              </div>
+
+              <div class="generation-content">
+                <span class="generation-year">2000 — 2009</span>
+
+                <h3>Anos 2000</h3>
+
+                <p>
+                  Novas experiências, jogos cada vez mais imersivos e a expansão da conectividade.
+                </p>
+
+                <ul class="generation-consoles">
+                  <li>PlayStation 2</li>
+                  <li>GameCube</li>
+                  <li>Xbox</li>
+                  <li>Nintendo Wii</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================================================
+           15. COLEÇÃO — GALERIA
+      =================================================== -->
+
+      <section class="section collection-section" id="colecao" aria-labelledby="collection-title">
+        <div class="container">
+          <div class="section-heading">
+            <span class="eyebrow">UNIVERSO RETRÔ</span>
+
+            <h2 id="collection-title">Minha <span>coleção.</span></h2>
+
+            <p>Consoles, cartuchos, acessórios e memórias que atravessam gerações.</p>
+          </div>
+
+          <!-- FILTROS DA GALERIA -->
+
+          <div
+            class="collection-filters"
+            id="collection-filters"
+            role="group"
+            aria-label="Filtrar coleção por década"
+            hidden
+          >
+            <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">
+              Todos
+            </button>
+
+            <button type="button" class="filter-btn" data-filter="80" aria-pressed="false">
+              Anos 80
+            </button>
+
+            <button type="button" class="filter-btn" data-filter="90" aria-pressed="false">
+              Anos 90
+            </button>
+
+            <button type="button" class="filter-btn" data-filter="2000" aria-pressed="false">
+              Anos 2000
+            </button>
+          </div>
+
+          <!-- GALERIA PRELIMINAR POR CATEGORIAS -->
+
+          <!-- GALERIA DE VIDEOGAMES POR DÉCADA -->
+
+          <div class="collection-grid" id="collection-grid">
+            <!-- ANOS 80 -->
+
+            <article class="collection-card" data-category="80">
+              <div class="collection-image">
+                <img
+                  src="assets/images/colecao/anos-80/colecao-80.png"
+                  alt="Composição ilustrativa de consoles, controles e cartuchos clássicos dos anos 80"
+                  width="1200"
+                  height="900"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+
+              <div class="collection-info">
+                <span class="collection-tag">ANOS 80</span>
+
+                <h3>Os primeiros clássicos</h3>
+
+                <p>Uma homenagem às origens da nostalgia.</p>
+              </div>
+            </article>
+
+            <!-- ANOS 90 -->
+
+            <article class="collection-card" data-category="90">
+              <div class="collection-image">
+                <img
+                  src="assets/images/colecao/anos-90/colecao-90.png"
+                  alt="Composição ilustrativa de videogames e acessórios clássicos dos anos 90"
+                  width="1200"
+                  height="900"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+
+              <div class="collection-info">
+                <span class="collection-tag">ANOS 90</span>
+
+                <h3>A revolução dos games</h3>
+
+                <p>Gerações que marcaram a infância.</p>
+              </div>
+            </article>
+
+            <!-- ANOS 2000 -->
+
+            <article class="collection-card" data-category="2000">
+              <div class="collection-image">
+                <img
+                  src="assets/images/colecao/anos-2000/colecao-2000.png"
+                  alt="Composição ilustrativa de consoles e videogames portáteis dos anos 2000"
+                  width="1200"
+                  height="900"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+
+              <div class="collection-info">
+                <span class="collection-tag">ANOS 2000</span>
+
+                <h3>Uma nova era</h3>
+
+                <p>O começo de novas experiências.</p>
+              </div>
+            </article>
+          </div>
+
+          <p id="collection-status" class="collection-status" role="status"></p>
+
+          <div class="section-action">
+            <a
+              href="https://www.instagram.com/retrogamesfloripa/"
+              class="btn btn-outline"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Acompanhar minha coleção
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================================================
+           16. CONTEÚDOS — REDES SOCIAIS
+      =================================================== -->
+
+      <section class="section content-section" id="conteudos" aria-labelledby="content-title">
+        <div class="container">
+          <div class="section-heading">
+            <span class="eyebrow">CONTINUE JOGANDO</span>
+
+            <h2 id="content-title">Conteúdo que <span>desperta memórias.</span></h2>
+
+            <p>Curiosidades, histórias, dicas e descobertas para quem vive o universo dos games.</p>
+          </div>
+
+          <!-- VÍDEO EM DESTAQUE -->
+
+          <div class="featured-content">
+            <!-- PLAYER DO YOUTUBE -->
+
+            <div class="featured-video" id="featured-video">
+              <a
+                href="https://www.youtube.com/watch?v=lHUt5Pckgqo"
+                class="video-trigger"
+                id="video-trigger"
+                data-video-id="lHUt5Pckgqo"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Reproduzir vídeo sobre videogames retrô baratos"
+              >
+                <img
+                  src="assets/images/conteudos/video-destaque.jpg"
+                  alt="8 videogames retrô baratos para comprar em 2026"
+                  class="video-thumbnail"
+                  loading="lazy"
+                  decoding="async"
+                />
+
+                <span class="video-overlay" aria-hidden="true"></span>
+
+                <span class="play-symbol" aria-hidden="true">▶</span>
+
+                <span class="video-label">ASSISTIR VÍDEO</span>
+              </a>
+            </div>
+
+            <!-- INFORMAÇÕES DO VÍDEO -->
+
+            <div class="featured-info">
+              <span class="eyebrow">GUIA RETRÔ</span>
+
+              <h3>Quer começar a colecionar?</h3>
+
+              <p>
+                Descubra curiosidades sobre videogames clássicos e conteúdos para quem deseja
+                conhecer melhor o mundo do colecionismo.
+              </p>
+
+              <a
+                href="https://www.youtube.com/@RetroGamesFloripa"
+                class="btn btn-primary"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Explorar conteúdos
+              </a>
+            </div>
+          </div>
+
+          <!-- PLATAFORMAS DIGITAIS -->
+
+          <!-- PLATAFORMAS DIGITAIS -->
+
+          <div class="social-grid">
+            <!-- INSTAGRAM -->
+
+            <a
+              href="https://www.instagram.com/retrogamesfloripa/"
+              class="social-card"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Conheça o Instagram da RetroGames Floripa"
+            >
+              <div class="social-card-header">
+                <svg
+                  class="social-icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <rect x="2" y="2" width="20" height="20" rx="5" />
+                  <circle cx="12" cy="12" r="4" />
+                  <circle cx="18" cy="6" r="1" fill="currentColor" />
+                </svg>
+
+                <span class="social-platform">Instagram</span>
+              </div>
+
+              <strong class="social-number">65 mil+</strong>
+
+              <span class="social-label">Seguidores</span>
+
+              <div class="social-card-footer">
+                <span>Seguir perfil</span>
+                <span aria-hidden="true">↗</span>
+              </div>
+            </a>
+
+            <!-- YOUTUBE -->
+
+            <a
+              href="https://www.youtube.com/@RetroGamesFloripa"
+              class="social-card"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Conheça o canal RetroGames Floripa no YouTube"
+            >
+              <div class="social-card-header">
+                <svg
+                  class="social-icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <rect x="2" y="5" width="20" height="14" rx="4" />
+                  <path d="M10 9L15 12L10 15Z" fill="currentColor" stroke="none" />
+                </svg>
+
+                <span class="social-platform">YouTube</span>
+              </div>
+
+              <strong class="social-number">6 mil+</strong>
+
+              <span class="social-label">Inscritos</span>
+
+              <div class="social-card-footer">
+                <span>Assistir vídeos</span>
+                <span aria-hidden="true">↗</span>
+              </div>
+            </a>
+
+            <!-- TIKTOK -->
+
+            <a
+              href="https://www.tiktok.com/@retrogamesfloripa"
+              class="social-card"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Conheça a RetroGames Floripa no TikTok"
+            >
+              <div class="social-card-header">
+                <svg class="social-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path
+                    d="M16.6 2h-3.3v13.2a3 3 0 1 1-2.5-3v-3.4a6.4 6.4 0 1 0 5.8 6.4V8.4a8.1 8.1 0 0 0 4.7 1.5V6.5A4.7 4.7 0 0 1 16.6 2Z"
+                  />
+                </svg>
+
+                <span class="social-platform">TikTok</span>
+              </div>
+
+              <strong class="social-number">5 mil+</strong>
+
+              <span class="social-label">Seguidores</span>
+
+              <div class="social-card-footer">
+                <span>Explorar vídeos</span>
+                <span aria-hidden="true">↗</span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================================================
+           17. PARCEIROS E CUPONS
+      =================================================== -->
+
+      <section class="section partners-section" id="parceiros" aria-labelledby="partners-title">
+        <div class="container">
+          <div class="section-heading">
+            <span class="eyebrow">MULTIPLAYER</span>
+
+            <h2 id="partners-title">Parceiros <span>da nostalgia.</span></h2>
+
+            <p>Conheça marcas que também fazem parte do universo dos videogames.</p>
+          </div>
+
+          <div class="partners-grid">
+            <article class="partner-card">
+              <div class="partner-logo">
+                <img
+                  src="assets/images/parceiros/mf-hobby.png"
+                  alt="Logotipo da MF Hobby, parceira da RetroGames Floripa"
+                  width="600"
+                  height="600"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+
+              <div class="partner-content">
+                <span class="partner-tag">PARCEIRO</span>
+
+                <h3>MF Hobby</h3>
+
+                <p>Encomende seus games diretamente do Japão.</p>
+
+                <div class="coupon-box">
+                  <span class="coupon-label"> CUPOM DO PARCEIRO </span>
+
+                  <div class="coupon-code-wrapper">
+                    <strong class="coupon-code">FLORIPA</strong>
+
+                    <button
+                      type="button"
+                      class="copy-coupon"
+                      data-coupon="FLORIPA"
+                      aria-label="Copiar cupom FLORIPA"
+                      hidden
+                    >
+                      Copiar
+                    </button>
+                  </div>
+
+                  <p class="coupon-feedback" id="coupon-feedback" role="status"></p>
+                </div>
+
+                <a
+                  href="https://www.mfhobby.com.br/"
+                  class="btn btn-primary partner-store-btn"
+                  target="_blank"
+                  rel="noopener noreferrer sponsored"
+                  aria-label="Visitar a loja MF Hobby"
+                >
+                  Visitar loja
+                  <span aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </article>
+
+            <!-- ESPAÇO PARA NOVOS PARCEIROS -->
+
+            <article class="partner-card partner-invitation">
+              <span class="partner-tag">NOVO PLAYER</span>
+
+              <h3>Sua marca pode estar aqui.</h3>
+
+              <p>Conecte sua empresa a uma comunidade apaixonada por videogames e nostalgia.</p>
+
+              <a href="#contato" class="btn btn-outline"> Quero ser parceiro </a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================================================
+           18. FAQ — CONTEÚDO SEMÂNTICO / AEO / GEO
+      =================================================== -->
+
+      <section class="section faq-section" id="faq" aria-labelledby="faq-title">
+        <div class="container faq-container">
+          <div class="section-heading">
+            <span class="eyebrow">CENTRAL DE AJUDA</span>
+
+            <h2 id="faq-title">Dúvidas <span>frequentes.</span></h2>
+          </div>
+
+          <div class="faq-list">
+            <details class="faq-item">
+              <summary>O que é a RetroGames Floripa?</summary>
+
+              <p>
+                A RetroGames Floripa é um projeto de criação de conteúdo dedicado aos videogames dos
+                anos 80, 90 e 2000, com foco em histórias, curiosidades, raridades e colecionismo.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary>Quem é Fernando Floripa?</summary>
+
+              <p>
+                Fernando Floripa é um criador de conteúdo e colecionador apaixonado por videogames
+                retrô, responsável pelo perfil RetroGames Floripa.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary>O que são videogames retrô?</summary>
+
+              <p>
+                Videogames retrô são jogos e consoles de gerações anteriores, valorizados por sua
+                importância histórica, características e experiências nostálgicas.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary>Como começar uma coleção de videogames?</summary>
+
+              <p>
+                Uma boa maneira de começar é escolher consoles e jogos de interesse pessoal,
+                pesquisar preços, verificar o estado de conservação e estabelecer um orçamento.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary>Como utilizar o cupom FLORIPA?</summary>
+
+              <p>
+                O código FLORIPA é divulgado pela RetroGames Floripa para compras com o parceiro MF
+                Hobby. Consulte diretamente a loja para confirmar a validade e as condições de
+                utilização.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary>Como fazer uma parceria com a RetroGames Floripa?</summary>
+
+              <p>
+                Empresas interessadas em parcerias podem entrar em contato pelo e-mail
+                <a href="mailto:floriparetrogames@gmail.com"> floriparetrogames@gmail.com </a>.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================================================
+           19. CONTATO — SEJA UM PARCEIRO
+      =================================================== -->
+
+      <section class="section contact-section" id="contato" aria-labelledby="contact-title">
+        <div class="contact-background" aria-hidden="true"></div>
+
+        <div class="container contact-container">
+          <div class="contact-content">
+            <span class="eyebrow">JOIN THE GAME</span>
+
+            <h2 id="contact-title">Vamos jogar <span>no mesmo time?</span></h2>
+
+            <p>
+              Sua marca também pode fazer parte dessa história. Vamos conectar negócios,
+              experiências e pessoas apaixonadas pelo universo gamer.
+            </p>
+
+            <div class="contact-actions">
+              <a
+                href="mailto:floriparetrogames@gmail.com?subject=Proposta%20de%20parceria"
+                class="btn btn-primary"
+              >
+                Quero ser parceiro
+              </a>
+
+              <a
+                href="https://www.instagram.com/retrogamesfloripa/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-outline"
+              >
+                Fale pelo Instagram
+              </a>
+            </div>
+
+            <a href="mailto:floriparetrogames@gmail.com" class="contact-email">
+              floriparetrogames@gmail.com
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ==================================================
+         20. FOOTER — RODAPÉ
+    =================================================== -->
+
+    <footer class="footer" id="footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <a href="#inicio" class="footer-logo" aria-label="RetroGames Floripa — Início">
+            <span class="logo-name">RetroGames</span>
+            <span class="logo-subtitle">FLORIPA</span>
+          </a>
+
+          <p>Grandes jogos. Grandes memórias. A nostalgia continua.</p>
+        </div>
+
+        <div class="footer-navigation">
+          <h2 class="footer-title">Navegação</h2>
+
+          <nav aria-label="Navegação do rodapé">
+            <ul>
+              <li><a href="#inicio">Início</a></li>
+              <li><a href="#sobre">Sobre</a></li>
+              <li><a href="#colecao">Coleção</a></li>
+              <li><a href="#conteudos">Conteúdos</a></li>
+              <li><a href="#parceiros">Parceiros</a></li>
+              <li><a href="#faq">Dúvidas frequentes</a></li>
+            </ul>
+          </nav>
+        </div>
+
+        <div class="footer-social">
+          <h2 class="footer-title">Conecte-se</h2>
+
+          <ul>
+            <li>
+              <a
+                href="https://www.instagram.com/retrogamesfloripa/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Instagram
+              </a>
+            </li>
+
+            <li>
+              <a
+                href="https://www.youtube.com/@RetroGamesFloripa"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                YouTube
+              </a>
+            </li>
+
+            <li>
+              <a
+                href="https://www.tiktok.com/@retrogamesfloripa"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                TikTok
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="footer-contact">
+          <h2 class="footer-title">Parcerias</h2>
+
+          <p>Faça parte dessa comunidade.</p>
+
+          <a href="#contato" class="btn btn-outline"> Seja parceiro </a>
+        </div>
+      </div>
+
+      <div class="container footer-bottom">
+        <p>
+          &copy; <span id="current-year">2026</span>
+          RetroGames Floripa. Todos os direitos reservados.
+        </p>
+
+        <!-- Ativar link após criação da política
+             de privacidade -->
+
+        <div class="footer-credit">
+          <span>Desenvolvido por</span>
+
+          <a href="https://filipeassis.dev/" target="_blank" rel="noopener noreferrer">
+            <strong>Filipe Assis</strong>
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ==========================================================
+     BOTÕES FLUTUANTES
+========================================================== -->
+
+    <!-- SUBIR AO TOPO -->
+
+    <button
+      class="floating-button back-to-top"
+      id="back-to-top"
+      type="button"
+      aria-label="Subir ao topo da página"
+      title="Subir ao topo"
+      hidden
+    >
+      <svg
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2.2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        aria-hidden="true"
+      >
+        <path d="M12 19V5" />
+        <path d="M5 12l7-7 7 7" />
+      </svg>
+    </button>
+
+    <!-- ==========================================================
+     CONTATO FLUTUANTE
+========================================================== -->
+
+    <div class="floating-contact">
+      <button
+        class="floating-button floating-contact-button"
+        id="floating-contact-button"
+        type="button"
+        aria-label="Abrir formulário de parceria"
+        aria-haspopup="dialog"
+        aria-controls="contact-modal"
+      >
+        <span class="floating-contact-bubble" id="floating-contact-bubble" aria-hidden="true">
+          <span class="contact-status-dot"></span>
+          Seja Parceiro
+        </span>
+
+        <svg
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.9"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <rect x="3" y="5" width="18" height="14" rx="2" />
+          <path d="m3 7 9 6 9-6" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- ==========================================================
+     MODAL DE CONTATO COMERCIAL
+========================================================== -->
+
+    <dialog class="contact-modal" id="contact-modal" aria-labelledby="contact-modal-title">
+      <div class="contact-modal-content">
+        <!-- FECHAR MODAL -->
+
+        <button
+          class="contact-modal-close"
+          id="contact-modal-close"
+          type="button"
+          aria-label="Fechar formulário"
+        >
+          &times;
+        </button>
+
+        <!-- CABEÇALHO -->
+
+        <div class="contact-modal-heading">
+          <span class="eyebrow">Join the Game</span>
+
+          <h2 id="contact-modal-title">Vamos <span>conversar?</span></h2>
+
+          <p>Sua marca pode fazer parte dessa história.</p>
+        </div>
+
+        <!-- FORMULÁRIO -->
+
+        <form
+          class="contact-form"
+          id="contact-form"
+          name="parcerias"
+          method="POST"
+          data-netlify="true"
+          netlify-honeypot="bot-field"
+        >
+          <input type="hidden" name="form-name" value="parcerias" />
+
+          <!-- PROTEÇÃO ANTISPAM -->
+
+          <div hidden>
+            <label>
+              Não preencha este campo:
+              <input name="bot-field" tabindex="-1" autocomplete="off" />
+            </label>
+          </div>
+
+          <!-- NOME -->
+
+          <div class="contact-form-group">
+            <label for="contact-name">Seu nome</label>
+
+            <input
+              type="text"
+              id="contact-name"
+              name="nome"
+              placeholder="Digite seu nome"
+              autocomplete="name"
+              maxlength="100"
+              required
+            />
+          </div>
+
+          <!-- E-MAIL -->
+
+          <div class="contact-form-group">
+            <label for="contact-email">Seu e-mail</label>
+
+            <input
+              type="email"
+              id="contact-email"
+              name="email"
+              placeholder="nome@empresa.com.br"
+              autocomplete="email"
+              maxlength="254"
+              required
+            />
+          </div>
+
+          <!-- ASSUNTO -->
+
+          <div class="contact-form-group">
+            <label for="contact-subject">Assunto</label>
+
+            <input
+              type="text"
+              id="contact-subject"
+              name="assunto"
+              placeholder="Ex.: Proposta de parceria"
+              maxlength="150"
+              required
+            />
+          </div>
+
+          <!-- MENSAGEM -->
+
+          <div class="contact-form-group">
+            <label for="contact-message">Mensagem</label>
+
+            <textarea
+              id="contact-message"
+              name="mensagem"
+              rows="4"
+              maxlength="3000"
+              placeholder="Conte um pouco sobre sua proposta..."
+              required
+            ></textarea>
+          </div>
+
+          <!-- ENVIAR -->
+
+          <button class="contact-form-submit" id="contact-form-submit" type="submit">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="m22 2-7 20-4-9-9-4 20-7Z" />
+              <path d="M22 2 11 13" />
+            </svg>
+
+            <span>Enviar mensagem</span>
+          </button>
+
+          <!-- STATUS DO ENVIO -->
+
+          <p
+            class="contact-form-status"
+            id="contact-form-status"
+            role="status"
+            aria-live="polite"
+          ></p>
+
+          <!-- PRIVACIDADE -->
+
+          <p class="contact-form-privacy">
+            Seus dados serão utilizados para responder ao seu contato. Consulte nossa
+            <a href="politica-de-privacidade.html"> Política de Privacidade. </a>
+          </p>
+        </form>
+      </div>
+    </dialog>
+
+    <!-- ==================================================
+         22. CONSENTIMENTO E PRIVACIDADE
+    =================================================== -->
+
+    <!-- Área reservada para gerenciamento de consentimento.
+         Ativar caso sejam implementados recursos que
+         necessitem de consentimento, como analytics,
+         publicidade ou determinadas integrações externas. -->
+
+    <!-- ==================================================
+         23. ARQUIVOS JAVASCRIPT
+    =================================================== -->
+
+    <script src="assets/js/navigation.js" defer></script>
+    <script src="assets/js/animations.js" defer></script>
+    <script src="assets/js/collection.js" defer></script>
+    <script src="assets/js/coupons.js" defer></script>
+    <script src="assets/js/cookies.js" defer></script>
+    <script src="assets/js/main.js" defer></script>
+    <script src="assets/js/counters.js" defer></script>
+    <script src="assets/js/floating-buttons.js" defer></script>
+  </body>
+</html>
